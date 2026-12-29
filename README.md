@@ -12,10 +12,11 @@ Conteúdo desenvolvido na disciplina Análise e Reconhecimento de padrões - 760
 Análise do dataset íris, aplicação do algoritmo de aprendizado de máquina supervisionado k-vizinhos em 2 dimensões e matriz de confusão.
 
 **Projeto 3**:
-
-
+Definição de atributos com exemplos em sinais de áudio, imagens, séries temporais, espaços multidimensionais.
 
 **Projeto 4**:
 
+Definição de atributos com exemplos em sinais de áudio, imagens, séries temporais, espaços multidimensionais.
+
 **Projeto 5**:
-Análise PCA do dataset íris
+Análise não supervisionada PCA (análise de componentes principais) do dataset íris.
