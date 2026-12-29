@@ -8,6 +8,10 @@ Conteúdo desenvolvido na disciplina Análise e Reconhecimento de padrões - 760
 - Parte B (autômatos): implementar e combinar os autômatos, reproduzir os padrões geométricos gerados por eles e analisar a distribuição do número de 1's nas saídas.
   
 **Projeto 2**:
+
 **Projeto 3**:
+
 **Projeto 4**:
+
 **Projeto 5**:
+Análise PCA do dataset íris
