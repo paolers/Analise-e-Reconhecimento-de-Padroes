@@ -9,7 +9,11 @@ Conteúdo desenvolvido na disciplina Análise e Reconhecimento de padrões - 760
   
 **Projeto 2**:
 
+Análise do dataset íris, aplicação do algoritmo de aprendizado de máquina supervisionado k-vizinhos em 2 dimensões e matriz de confusão.
+
 **Projeto 3**:
+
+
 
 **Projeto 4**:
 
